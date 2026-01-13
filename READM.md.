@@ -1,0 +1,80 @@
+📖 Sobre o Projeto
+O Career.AI é uma plataforma de mentoria automatizada que ajuda profissionais a entenderem seu posicionamento no mercado tech. Através da análise cruzada de Currículo (PDF), LinkedIn e GitHub, a plataforma identifica pontos fortes, lacunas de competência e gera um plano de ação (roadmap) personalizado para o cargo desejado.
+
+Nota Técnica: Esta versão foca na excelência da Interface de Usuário (UI) e Experiência do Usuário (UX). O processamento de dados é simulado via Mock Service para demonstrar a arquitetura de apresentação, enquanto o backend está em fase de planejamento.
+
+✨ Funcionalidades
+Análise Multicanal: Scan de currículo, perfil social e repositórios de código.
+
+Match Score: Cálculo de compatibilidade entre o perfil atual e o cargo alvo.
+
+Identificação de Gaps: Aponta exatamente o que falta (tecnologias, soft skills ou otimização de perfil).
+
+Roadmap de Evolução: Plano de ação dividido em fases para alcançar o próximo nível profissional.
+
+Interface Responsiva: Experiência fluida com animações de alta fidelidade.
+
+🛠️ Tecnologias Utilizadas
+Frontend: React.js (v19) + TypeScript
+
+Estilização: Tailwind CSS (v4)
+
+Animações: Framer Motion
+
+Ícones: Lucide React
+
+Build Tool: Vite
+
+Deployment: GitHub Pages
+
+🏗️ Arquitetura Planejada (Roadmap de Produção)
+Para escalar este projeto para um produto comercial com usuários reais, o plano de engenharia já está traçado:
+
+1. Backend & Inteligência (Fase 2)
+Linguagem: Python (FastAPI) pela alta performance e suporte a libs de IA.
+
+IA: Integração com OpenAI API (GPT-4o) ou Claude 3.5 Sonnet para análise semântica dos PDFs.
+
+Extração de Dados: Uso de PyPDF2 para leitura de currículos e GitHub REST API para análise de commits e tecnologias.
+
+2. Infraestrutura
+Banco de Dados: PostgreSQL para histórico de evolução do usuário.
+
+Autenticação: Clerk ou JWT para login seguro.
+
+🚀 Como Executar o Projeto Localmente
+Clone o repositório:
+
+Bash
+
+git clone https://github.com/gustavodev856/career-ai-analyzer.git
+Entre na pasta:
+
+Bash
+
+cd career-ai-web
+Instale as dependências:
+
+Bash
+
+npm install
+Inicie o servidor de desenvolvimento:
+
+Bash
+
+npm run dev
+🎯 Melhorias Futuras (Roadmap)
+[ ] Integração real com API do GitHub para ler linguagens mais usadas.
+
+[ ] Botão de "Exportar PDF" para o Roadmap gerado.
+
+[ ] Dashboard de evolução contínua para o usuário.
+
+[ ] Simulação de entrevista técnica baseada nos "Gaps" encontrados.
+
+👤 Autor
+Gustavo Vasconcelos
+
+LinkedIn: Seu Perfil Aqui
+
+GitHub: @gustavodev856
